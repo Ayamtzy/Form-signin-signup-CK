@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM SIGN UP</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Sign-Up Form</h2>
+        <form id="signupForm">
+            <div class="row">
+                <label for="username">Username</label>
+                <br>
+                <input type="text" id="username" name="username" required placeholder="Username">
+            </div>
+
+            <div class="row">
+                <label for="email">Email</label>
+                <br>
+                <input type="text" id="email" name="email" required placeholder="Email">
+            </div>
+
+            <div class="row">
+                <label for="password">Password</label>
+                <br>
+                <input type="password" id="password" name="password" required placeholder="Password">
+                <span class="toggle" onclick="togglePass('password','eyeIcon')">
+                    <img id="eyeIcon" src="./assets/show.png" alt="show" width="20px">
+                </span>
+            </div>
+
+            <div class="row">
+                <label for="confirm">Re-Password</label>
+                <br>
+                <input type="password" id="confirm" name="confirm" required placeholder="Re-enter password">
+                <span class="toggle" onclick="togglePass('confirm','eyeIcon1')">
+                    <img id="eyeIcon1" src="./assets/show.png" alt="show" width="20px">
+                </span>
+            </div>
+           
+            <div class="row">
+                <button type="submit">SIGN UP</button>
+            </div>
+           
+            <div class="link">
+               Have an account already? <span><a href="./index.html">Click here to sign in</a></span>
+           </div>
+        </form>
+    </div>
+
+    <script src="./script1.js"></script>
+</body>
+</html>
